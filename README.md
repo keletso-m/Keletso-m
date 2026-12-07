@@ -1,16 +1,32 @@
 # 💫 About Me
-Software Engineer interested in full-stack development, building scalable applications, and exploring the technologies behind modern software.<br><br>🔭 **I'm currently exploring:** <br>
-Full-stack development and modern web technologies<br>
-Backend engineering, REST APIs, and distributed systems<br>
-Cloud computing, DevOps, and platform engineering<br>
-Systems programming, Linux, and networking<br>
-Software architecture and application security<br><br>🌱 **I'm currently interested in:** <br>
-Full-stack and backend development<br>
-Building applications with Python, C++, C#, Java, and TypeScript<br>
-Frontend technologies and modern application frameworks<br>
-Database design, APIs, and system integration<br>
-Cloud infrastructure, automation, and DevOps<br>
-Open source: exploring projects, learning from the community, and contributing where I can<br><br>⚡ **Fun fact:** I'm good at chess and enjoy problem-solving, experimenting with new technologies, and figuring out how things work under the hood.
+
+I'm a software engineer interested in building applications, solving engineering problems, and exploring the technologies that power modern software. I enjoy working across the full stack, from developing interactive user interfaces and designing backend services to working with databases, APIs, and the infrastructure behind applications.
+
+🔭 **Currently Exploring:**
+- Full-stack application development and modern software architectures
+- Backend engineering, REST APIs, and distributed systems
+- Cloud computing, DevOps, and platform engineering
+- Systems programming, Linux internals, and network programming
+- Software security and application security
+
+🌱 **What I Enjoy Building & Learning:**
+- Full-stack web applications and backend services
+- Scalable APIs, database-driven applications, and system integrations
+- Applications using different languages, frameworks, and technologies
+- Developer tools, infrastructure, and automation
+- Exploring how software works under the hood, from application-level code to operating systems and networking
+
+🛠️ **Technologies I Work With:**
+
+- **Languages:** Python, C++, C#, Java, TypeScript
+- **Backend:** .NET, FastAPI, NestJS
+- **Frontend:** React, Angular
+- **Databases:** PostgreSQL, SQL
+- **Other:** Linux, Docker, Git, REST APIs, TCP/IP
+
+⚡ **Fun Fact:** I enjoy chess, problem-solving, and taking things apart (usually software) to understand how they work.
+
+Always building, experimenting, and learning something new.
 
 
 ## 🌐 Socials:
