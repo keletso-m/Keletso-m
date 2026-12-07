@@ -1,5 +1,16 @@
-# 💫 About Me 
-Software developer focused on backend engineering, systems programming, and building secure, scalable applications.<br><br>🔭 I’m currently Currently learning: <br>SOC 1, defensive security and offensive security<br>Cloud computing, platform engineering, distributed systems<br>Hands-on cybersecurity labs and challenges on TryHackMe and Hack The Box<br>Linux, networking, and low-level programming<br><br>🌱 I’m currently interested in: <br>Networking & distributed systems<br>Linux & systems engineering<br>Cybersecurity<br>Cloud engineering<br>DevOps & infrastructure<br>Open source: exploring projects, learning from the community, and eventually contributing where I can<br><br>⚡ Fun fact: I am good at chess and problem solving.
+# 💫 About Me
+Software Engineer interested in full-stack development, building scalable applications, and exploring the technologies behind modern software.<br><br>🔭 **I'm currently exploring:** <br>
+Full-stack development and modern web technologies<br>
+Backend engineering, REST APIs, and distributed systems<br>
+Cloud computing, DevOps, and platform engineering<br>
+Systems programming, Linux, and networking<br>
+Software architecture and application security<br><br>🌱 **I'm currently interested in:** <br>
+Full-stack and backend development<br>
+Building applications with Python, C++, C#, Java, and TypeScript<br>
+Frontend technologies and modern application frameworks<br>
+Database design, APIs, and system integration<br>
+Cloud infrastructure, automation, and DevOps<br>
+Open source: exploring projects, learning from the community, and contributing where I can<br><br>⚡ **Fun fact:** I'm good at chess and enjoy problem-solving, experimenting with new technologies, and figuring out how things work under the hood.
 
 
 ## 🌐 Socials:
